@@ -7,7 +7,9 @@ Análise descritiva de dados de ocorrência fornecido pelo [Portal da Biodiversi
 
 
 ## Sobre os dados
-```Dados de ocorrência são definidos a partir de uma observação individual de um animal ou planta, para essa observação muitas informações podem ser registradas, tais como, taxonomia da espécie, data, hora, local (lat/log), nome comum, coleção a que pertence, entre outros. Para esse projeto foi escolhido os dados de ocorrência, para uso público, em formato CSV fornecidos pelo Portal da Biodiversidade. ```
+`
+Dados de ocorrência são definidos a partir de uma observação individual de um animal ou planta, para essa observação muitas informações podem ser registradas, tais como, taxonomia da espécie, data, hora, local (lat/log), nome comum, coleção a que pertence, entre outros. Para esse projeto foi escolhido os dados de ocorrência, para uso público, em formato CSV fornecidos pelo Portal da Biodiversidade. 
+`
 
 ## Referências
 <https://portaldabiodiversidade.icmbio.gov.br/portal/>
