@@ -9,6 +9,16 @@ Análise descritiva de dados de ocorrência fornecido pelo [Portal da Biodiversi
 ## Sobre os dados
 Dados de ocorrência são definidos a partir de uma observação individual de um animal ou planta, para essa observação muitas informações podem ser registradas, tais como, taxonomia da espécie, data, hora, local (lat/log), nome comum, coleção a que pertence, entre outros. Para esse projeto foi escolhido os dados de ocorrência, para uso público, em formato CSV fornecidos pelo Portal da Biodiversidade. 
 
+## Funções disponíveis
+
+**Função nivelTaxonomico** - Identifica até qual nível taxônomico a ocorrência foi identificada.
+Seis campos definem a espécie: Filo;Classe;Ordem;Familia;Genero;Especie do mais genérico (Filo) para o mais específico (Especie), é comum que em alguns casos, o preenchimento pare em família ou genêro por exemplo.
+
+**Função filtros** - Filtra ocorrências por estados, nome de espécie (nome exato ou parte do nome) e categoria de ameaça.
+
+**Função verificarCoordenadas** - Cria uma funcionalidade para avaliar se a informação de longitude e latitude corresponde a informação presente na localização, utiliza o Geocode.
+Obs: Em alguns arquivos, as colunas longitude e latitude estão com formato errado (caracteres ao invés de números ou sem ponto), o que impossibilita que o geocode reconheça os dados. 
+
 
 ## Referências
 <https://portaldabiodiversidade.icmbio.gov.br/portal/>
