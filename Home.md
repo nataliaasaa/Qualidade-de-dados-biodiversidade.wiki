@@ -14,7 +14,7 @@ Dados de ocorrência são definidos a partir de uma observação individual de u
 **Função nivelTaxonomico** - Identifica até qual nível taxônomico a ocorrência foi identificada.
 Seis campos definem a espécie: Filo;Classe;Ordem;Familia;Genero;Especie do mais genérico (Filo) para o mais específico (Especie), é comum que em alguns casos, o preenchimento pare em família ou genêro por exemplo.
 
-**Função filtros** - Filtra ocorrências por estados, nome de espécie (nome exato ou parte do nome) e categoria de ameaça.
+**Função filtros** - Filtra ocorrências por estados, categoria de ameaça por nome de espécie (nome exato ou parte do nome).
 
 **Função verificarCoordenadas** - Cria uma funcionalidade para avaliar se a informação de longitude e latitude corresponde a informação presente na localização, utiliza o Geocode.
 
