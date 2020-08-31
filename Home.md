@@ -1,6 +1,8 @@
 # Projeto de Avaliação de qualidade de dados de biodiversidade
 
-Estudos na área de ecologia e conservação da biodiversidade são baseados em observações da natureza. Para que tais estudos normalmente é necessário utilizar uma grande quantidade de dados em grandes escala geografica e temporal.
+Estudos na área de ecologia e conservação da biodiversidade são baseados em observações da natureza. Para que tais estudos sejam realizados, normalmente é necessário utilizar uma grande quantidade de dados de ocorrência em grandes escala geográfica e temporal.
+Informações, tais como: taxonomia da espécie, data, hora, local, nome comum, coleção a que pertence, entre outras, são registradas e armazenadas como metadados e distribuídas em diferentes portais.
+Este pacote dispõe de ferramentas escritas em linguagem de programação Python que fornecem uma análise referente a qualidade de dados sobre biodiversidade.
 
 ## Objetivo
 Análise descritiva de dados de ocorrência fornecido pelo [Portal da Biodiversidade] (https://portaldabiodiversidade.icmbio.gov.br/portal/), com base na qualidade dos dados. 
