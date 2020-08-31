@@ -30,4 +30,5 @@ Obs: Em alguns arquivos, as colunas longitude e latitude estão com formato erra
 
 
 ## Referências
-<https://portaldabiodiversidade.icmbio.gov.br/portal/>
+[Portal da Biodiversidade]<https://portaldabiodiversidade.icmbio.gov.br/portal/>
+[Geocode]<https://opencagedata.com/tutorials/geocode-in-python>
