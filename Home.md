@@ -26,8 +26,6 @@ Seis campos definem a espécie: Filo;Classe;Ordem;Familia;Genero;Especie do mais
 
 **Função verificarCoordenadas** - Cria uma funcionalidade para avaliar se a informação de longitude e latitude corresponde a informação presente na localização, utiliza o Geocode.
 
-Obs: Em alguns arquivos, as colunas longitude e latitude estão com formato errado (caracteres ao invés de números ou sem ponto), o que impossibilita que o geocode reconheça os dados. 
-
 
 ## Referências
 [Portal da Biodiversidade](https://portaldabiodiversidade.icmbio.gov.br/portal/)
