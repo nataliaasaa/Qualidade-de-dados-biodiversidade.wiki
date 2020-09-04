@@ -15,13 +15,16 @@ Dados de ocorrência são definidos a partir de uma observação individual de u
 
 Para utilizar uma função presente no pacote:
 
-Primeiro passo: `pip install -i https://test.pypi.org/simple/ qualidadedados`
-`pip install opencage` (Pacote utilizado na classe)
+Primeiro passo:
+* `pip install -i https://test.pypi.org/simple/ qualidadedados`
+* `pip install opencage` (Pacote utilizado na classe)
 
 De qualidadedados importe qualidade_dados:
+
 `from qualidadedados import qualidade_dados`
 
 Para utilizar a função desejada:
+
 `qualidade_dados.QualidadeDados().funçãodesejada()`
 
 ## Funções disponíveis
