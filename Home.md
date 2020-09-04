@@ -38,8 +38,6 @@ Seis campos definem a espécie: Filo;Classe;Ordem;Familia;Genero;Especie do mais
 
 **Função filtro_especie** - Filtra a categoria de ameaça dado como entrada o nome de espécie (nome exato ou parte do nome).
 
-**Função numTotalIndividuos** - Retorna o número total de indivíduos registrados.
-
 **Função verificarCoordenadas** - Cria uma funcionalidade para avaliar se a informação de longitude e latitude corresponde a informação presente na localização, utiliza o Geocode.
 
 
