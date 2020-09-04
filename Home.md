@@ -29,8 +29,11 @@ Para utilizar a função desejada:
 
 ## Funções disponíveis
 
-**Função dadosFaltantesPorColuna** - Método que retorna a média de dados faltantes por coluna contidas no Database analisado. Deve ser implementado com: <objeto>.transformToDictList(), e em seguida: <objeto>.dadosFaltantesPorColuna().
+**Função dadosFaltantesPorColuna** - Método que retorna a média de dados faltantes por coluna contidas no Database analisado. Deve ser implementado com: 
 
+* `<objeto>.transformToDictList()`*
+
+* `<objeto>.dadosFaltantesPorColuna()`*
 
 **Função nivelTaxonomico** - Identifica até qual nível taxônomico a ocorrência foi identificada.
 Seis campos definem a espécie: Filo;Classe;Ordem;Familia;Genero;Especie do mais genérico (Filo) para o mais específico (Especie), é comum que em alguns casos, o preenchimento pare em família ou genêro por exemplo.
