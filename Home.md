@@ -11,6 +11,19 @@ Análise descritiva de dados de ocorrência fornecido pelo [Portal da Biodiversi
 ## Sobre os dados
 Dados de ocorrência são definidos a partir de uma observação individual de um animal ou planta, para essa observação muitas informações podem ser registradas, tais como, taxonomia da espécie, data, hora, local (lat/log), nome comum, coleção a que pertence, entre outros. Para esse projeto foi escolhido os dados de ocorrência, para uso público, em formato CSV fornecidos pelo Portal da Biodiversidade. 
 
+## Baixando o pacote
+
+Para utilizar uma função presente no pacote:
+
+Primeiro passo: `pip install -i https://test.pypi.org/simple/ qualidadedados`
+`pip install opencage` (Pacote utilizado na classe)
+
+De qualidadedados importe qualidade_dados:
+`from qualidadedados import qualidade_dados`
+
+Para utilizar a função desejada:
+`qualidade_dados.QualidadeDados().funçãodesejada()`
+
 ## Funções disponíveis
 
 **Função dadosFaltantesPorColuna** - Método que retorna a média de dados faltantes por coluna contidas no Database analisado.
